@@ -1,0 +1,14 @@
+
+pluginManagement {
+    repositories {
+        mavenCentral()          // ← пусть сначала пробует Централку
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        mavenCentral()
+    }
+}
+rootProject.name = 'api'
